@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Student Portal | DIU BusCare
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- =================================================
+     NAVIGATION BAR
+================================================= -->
+
+<header class="navbar">
+
+    <a
+        href="index.html"
+        class="brand"
+    >
+
+        <img
+            src="images/diu-logo.png"
+            alt="Daffodil International University Logo"
+            class="diu-logo"
+        >
+
+        <div class="brand-info">
+
+            <strong>
+                DIU BusCare
+            </strong>
+
+            <small>
+                Bus Service Complaint System
+            </small>
+
+        </div>
+
+    </a>
+
+
+    <!-- Only Home -->
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+    </nav>
+
+</header>
+
+
+
+<!-- =================================================
+     PAGE HEADER
+================================================= -->
+
+<section class="page-header">
+
+    <span>
+        DIU STUDENT PORTAL
+    </span>
+
+
+    <h1>
+        Report a Bus Service Issue
+    </h1>
+
+
+    <p>
+        Submit your complaint and track its progress
+        through the DIU BusCare system.
+    </p>
+
+</section>
+
+
+
+<!-- =================================================
+     COMPLAINT FORM
+================================================= -->
+
+<section class="form-section">
+
+
+    <div class="form-card">
+
+
+        <div class="section-heading">
+
+            <span>
+                SUBMIT A COMPLAINT
+            </span>
+
+
+            <h2>
+                Tell Us What Happened
+            </h2>
+
+
+            <p>
+                Please provide accurate information so
+                the authority can take proper action.
+            </p>
+
+        </div>
+
+
+
+        <form id="complaintForm">
+
+
+            <!-- =====================================
+                 STUDENT INFORMATION
+            ====================================== -->
+
+            <div class="form-grid">
+
+
+                <!-- Student Name -->
+
+                <div class="form-group">
+
+                    <label for="studentName">
+                        Student Name *
+                    </label>
+
+                    <input
+                        type="text"
+                        id="studentName"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- Student ID -->
+
+                <div class="form-group">
+
+                    <label for="studentId">
+                        Student ID *
+                    </label>
+
+                    <input
+                        type="text"
+                        id="studentId"
+                        placeholder="Example: 253-35-447"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- Email -->
+
+                <div class="form-group">
+
+                    <label for="studentEmail">
+                        DIU Email *
+                    </label>
+
+                    <input
+                        type="email"
+                        id="studentEmail"
+                        placeholder="example@diu.edu.bd"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- Contact -->
+
+                <div class="form-group">
+
+                    <label for="studentPhone">
+                        Contact Number *
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="studentPhone"
+                        placeholder="01XXXXXXXXX"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- =================================
+                     BUS INFORMATION
+                ================================== -->
+
+
+                <!-- Bus Route -->
+
+                <div class="form-group">
+
+                    <label for="busRoute">
+                        Bus Route *
+                    </label>
+
+                    <select
+                        id="busRoute"
+                        required
+                    >
+
+                        <option value="">
+                            Select Bus Route
+                        </option>
+
+                        <option value="Dhanmondi Route">
+                            Dhanmondi Route
+                        </option>
+
+                        <option value="Mirpur Route">
+                            Mirpur Route
+                        </option>
+
+                        <option value="Uttara Route">
+                            Uttara Route
+                        </option>
+
+                        <option value="Mohammadpur Route">
+                            Mohammadpur Route
+                        </option>
+
+                        <option value="Badda Route">
+                            Badda Route
+                        </option>
+
+                        <option value="Jatrabari Route">
+                            Jatrabari Route
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <!-- Bus Number -->
+
+                <div class="form-group">
+
+                    <label for="busNumber">
+                        Bus Number *
+                    </label>
+
+                    <input
+                        type="text"
+                        id="busNumber"
+                        placeholder="Example: DIU-12"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- =================================
+                     COMPLAINT TYPE
+                ================================== -->
+
+
+                <div class="form-group full">
+
+                    <label for="complaintType">
+                        Complaint Type *
+                    </label>
+
+                    <select
+                        id="complaintType"
+                        required
+                    >
+
+                        <option value="">
+                            Select Complaint Type
+                        </option>
+
+                        <option value="Late Service">
+                            Late Service
+                        </option>
+
+                        <option value="Driver Behaviour">
+                            Driver Behaviour
+                        </option>
+
+                        <option value="Unsafe Driving">
+                            Unsafe Driving
+                        </option>
+
+                        <option value="Bus Condition">
+                            Bus Condition
+                        </option>
+
+                        <option value="AC Problem">
+                            AC Problem
+                        </option>
+
+                        <option value="Overcrowding">
+                            Overcrowding
+                        </option>
+
+                        <option value="Route Problem">
+                            Route Problem
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <!-- Incident Date -->
+
+                <div class="form-group full">
+
+                    <label for="incidentDate">
+                        Date of Incident *
+                    </label>
+
+                    <input
+                        type="date"
+                        id="incidentDate"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- Description -->
+
+                <div class="form-group full">
+
+                    <label for="complaintDescription">
+                        Complaint Description *
+                    </label>
+
+                    <textarea
+                        id="complaintDescription"
+                        placeholder="Describe your problem in detail..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- Submit Button -->
+
+            <button
+                type="submit"
+                class="submit-btn"
+            >
+
+                📩 Submit Complaint
+
+            </button>
+
+
+        </form>
+
+
+
+        <!-- =====================================
+             SUCCESS MESSAGE
+        ====================================== -->
+
+        <div
+            id="complaintSuccess"
+            class="complaint-result hidden"
+        >
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     TRACK COMPLAINT
+================================================= -->
+
+<section
+    class="tracking-section"
+    id="track"
+>
+
+
+    <div class="section-heading">
+
+        <span>
+            COMPLAINT TRACKING
+        </span>
+
+
+        <h2>
+            Track Your Complaint
+        </h2>
+
+
+        <p>
+            Enter your Complaint ID to check the
+            latest status of your complaint.
+        </p>
+
+    </div>
+
+
+
+    <!-- Search Box -->
+
+    <div class="track-box">
+
+        <input
+            type="text"
+            id="trackComplaintId"
+            placeholder="Example: DIU-BC-20260816-001"
+        >
+
+
+        <button
+            type="button"
+            id="trackButton"
+        >
+
+            🔎 Track
+
+        </button>
+
+    </div>
+
+
+
+    <!-- Tracking Result -->
+
+    <div
+        id="trackingResult"
+        class="complaint-result"
+    >
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =================================================
+     FOOTER
+================================================= -->
+
+<footer>
+
+
+    <div class="footer-brand">
+
+        <img
+            src="images/diu-logo.png"
+            alt="DIU Logo"
+        >
+
+
+        <div>
+
+            <strong>
+                Daffodil International University
+            </strong>
+
+
+            <p>
+                DIU Bus Service Complaint Management System
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <div>
+
+        <p>
+            Better Service • Better Campus • Better Tomorrow
+        </p>
+
+
+        <small>
+            © 2026 Daffodil International University
+        </small>
+
+    </div>
+
+
+</footer>
+
+
+
+<!-- JavaScript -->
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
